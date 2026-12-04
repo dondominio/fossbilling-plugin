@@ -1,0 +1,29 @@
+{
+  "total_count": 2,
+  "workflows": [
+    {
+      "id": 441199804,
+      "node_id": "W_kwDOKq1Ktc4aTCy8",
+      "name": "Ops Inventory",
+      "path": ".github/workflows/ops_inventory.yml",
+      "state": "active",
+      "created_at": "2026-12-04T17:39:58.000Z",
+      "updated_at": "2026-12-04T17:39:58.000Z",
+      "url": "https://api.github.com/repos/dondominio/fossbilling-plugin/actions/workflows/441199804",
+      "html_url": "https://github.com/dondominio/fossbilling-plugin/blob/main/.github/workflows/ops_inventory.yml",
+      "badge_url": "https://github.com/dondominio/fossbilling-plugin/workflows/Ops%20Inventory/badge.svg"
+    },
+    {
+      "id": 441190097,
+      "node_id": "W_kwDOKq1Ktc4aTAbR",
+      "name": "Scan Check",
+      "path": ".github/workflows/scan.yml",
+      "state": "active",
+      "created_at": "2026-12-04T17:30:26.000Z",
+      "updated_at": "2026-12-04T17:30:26.000Z",
+      "url": "https://api.github.com/repos/dondominio/fossbilling-plugin/actions/workflows/441190097",
+      "html_url": "https://github.com/dondominio/fossbilling-plugin/blob/main/.github/workflows/scan.yml",
+      "badge_url": "https://github.com/dondominio/fossbilling-plugin/workflows/Scan%20Check/badge.svg"
+    }
+  ]
+}
